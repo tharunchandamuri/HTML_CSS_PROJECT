@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+
+/* HEADER */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+color:black;
+}
+
+.nav a{
+margin:0 15px;
+text-decoration:none;
+color:black;
+}
+
+.shop-btn{
+background:green;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:30px;
+}
+
+.hamburger{
+display:none;
+font-size:25px;
+cursor:pointer;
+}
+
+
+
+/* HERO 
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+background:linear-gradient(#dbeef7,#ffffff);
+}
+*/
+
+.hero-image{
+    width: 100px;
+    height:500px;
+    background-size:flex;
+    background-position:center
+}
+.hero-text h1{
+font-size:60px;
+margin:20px 0;
+}
+
+.stats{
+display:flex;
+gap:40px;
+margin:30px 0;
+}
+
+.stats h2{
+font-size:40px;
+color:#0a7f3f;
+}
+
+
+
+/* PRODUCT */
+
+.product-section{
+display:flex;
+gap:60px;
+padding:80px;
+}
+
+.main-image{
+width:400px;
+border-radius:10px;
+}
+
+.thumbnails img{
+width:70px;
+margin:10px;
+cursor:pointer;
+}
+
+.subscription-box label{
+display:block;
+padding:15px;
+border:1px solid #ccc;
+margin:10px 0;
+}
+
+.cart-btn{
+display:block;
+margin-top:20px;
+background:linear-gradient(green,#0a5d30);
+padding:15px;
+text-align:center;
+border-radius:30px;
+color:white;
+text-decoration:none;
+}
+
+
+
+/* PERCENTAGE */
+
+.stats-section{
+display:flex;
+justify-content:space-around;
+padding:60px;
+background:linear-gradient(90deg,#0a5d30,#0d7d3f);
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:50px;
+}
+
+
+
+/* TABLE */
+
+.comparison{
+padding:80px;
+text-align:center;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:40px;
+}
+
+td,th{
+border:1px solid #444;
+padding:15px;
+}
+
+.try-btn{
+margin-top:40px;
+padding:15px 30px;
+border-radius:30px;
+background:green;
+color:white;
+border:none;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.product-section{
+flex-direction:column;
+}
+
+.nav{
+display:none;
+}
+
+.hamburger{
+display:block;
+}
+
+}

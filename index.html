@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTG Perfumes</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="logo">GTG</div>
+
+<nav class="nav" id="nav">
+
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Fragrances</a>
+<a href="#">About Us</a>
+<a href="#">Blog</a>
+<a href="#">Contact</a>
+
+</nav>
+
+<div class="header-right">
+
+<button class="search">🔍</button>
+<button class="shop-btn">Shop Now</button>
+
+</div>
+
+<div class="hamburger" id="hamburger">
+☰
+</div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<span class="badge">Awarded the best perfume in the world</span>
+
+<h1>Live your best life.</h1>
+
+<div class="stats">
+
+<div>
+<h2>10x</h2>
+<p>power</p>
+</div>
+
+<div>
+<h2>9</h2>
+<p>ingredients</p>
+</div>
+
+<div>
+<h2>20K+</h2>
+<p>happy customers</p>
+</div>
+
+</div>
+
+<button class="shop-btn">Shop Now</button>
+<div class="hero-image">
+<img src="assets\hero-perfume.png">
+</div>
+</div>
+
+
+
+</section>
+
+
+<!-- PRODUCT SECTION -->
+
+<section class="product-section">
+
+<div class="gallery">
+
+<img id="mainImage" src="assets\perfume1.jpg" class="main-image">
+
+<div class="gallery-controls">
+
+<button onclick="prevImage()">←</button>
+<button onclick="nextImage()">→</button>
+
+</div>
+
+<div class="thumbnails">
+
+<img src="assets\thumb1.jpg" onclick="changeImage(0)">
+<img src="assets\thumb2.jpg" onclick="changeImage(1)">
+<img src="assets\thumb3.jpg" onclick="changeImage(2)">
+<img src="assets\thumb4.jpg" onclick="changeImage(3)">
+
+</div>
+
+</div>
+
+
+<div class="product-details">
+
+<h2>GTG Perfumes</h2>
+
+<div class="rating">
+★★★★★ <span>4.7 (999+ reviews)</span>
+</div>
+
+<p>
+Experience the timeless allure backed by modern artistry,
+captured in every bottle of our fragrance.
+</p>
+
+
+<!-- SUBSCRIPTION -->
+
+<div class="subscription-box">
+
+<label>
+
+<input type="radio" name="purchase" value="single" checked>
+
+Single Subscription
+<span class="price">$99.99</span>
+
+</label>
+
+<label>
+
+<input type="radio" name="purchase" value="double">
+
+Double Subscription
+<span class="price">$169.99</span>
+
+</label>
+
+</div>
+
+
+<!-- FRAGRANCES -->
+
+<div class="fragrances">
+
+<label>
+<input type="radio" name="fragrance" value="original" checked>
+Original
+</label>
+
+<label>
+<input type="radio" name="fragrance" value="lily">
+Lily
+</label>
+
+<label>
+<input type="radio" name="fragrance" value="rose">
+Rose
+</label>
+
+</div>
+
+<a id="cartLink" href="#" class="cart-btn">Add to Cart</a>
+
+</div>
+
+</section>
+
+
+
+<!-- PERCENTAGE SECTION -->
+
+<section class="stats-section">
+
+<div class="stat">
+<h2 class="count" data-target="84">0</h2>
+<p>Lorem ipsum dolor sit amet</p>
+</div>
+
+<div class="stat">
+<h2 class="count" data-target="78">0</h2>
+<p>Lorem ipsum</p>
+</div>
+
+<div class="stat">
+<h2 class="count" data-target="89">0</h2>
+<p>Lorem ipsum</p>
+</div>
+
+<div class="stat">
+<h2 class="count" data-target="90">0</h2>
+<p>Lorem ipsum</p>
+</div>
+
+</section>
+
+
+
+<!-- TABLE SECTION -->
+
+<section class="comparison">
+
+<h2>Why GTG is the #1 Choice</h2>
+
+<table>
+
+<tr>
+<th>Qualities</th>
+<th>GTG</th>
+<th>Arose</th>
+<th>Bella</th>
+<th>Daisies</th>
+</tr>
+
+<tr>
+<td>Potency</td>
+<td>10x</td>
+<td>1x</td>
+<td>1x</td>
+<td>10x</td>
+</tr>
+
+<tr>
+<td>Longevity</td>
+<td>✔</td>
+<td>✖</td>
+<td>✖</td>
+<td>✔</td>
+</tr>
+
+<tr>
+<td>Sillage</td>
+<td>✔</td>
+<td>✖</td>
+<td>✖</td>
+<td>✖</td>
+</tr>
+
+<tr>
+<td>Price vs Quality</td>
+<td>✔</td>
+<td>✔</td>
+<td>✖</td>
+<td>✔</td>
+</tr>
+
+</table>
+
+<button class="try-btn">Try it Risk-Free</button>
+
+</section>
+
+<footer class="footer">
+
+<div class="container footer-grid">
+
+<div class="logo">GTG</div>
+
+<div>
+<p>Company</p>
+<a href="#">About</a>
+<a href="#">Careers</a>
+</div>
+
+<div>
+<p>Support</p>
+<a href="#">Contact</a>
+<a href="#">Help</a>
+</div>
+
+</div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
